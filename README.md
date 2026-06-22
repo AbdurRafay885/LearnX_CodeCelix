@@ -183,6 +183,7 @@ This project was built collaboratively. Each member was responsible for a distin
 | **Member 5** | Course Detail page and Lesson Player page |
 | **Member 6** | Student Dashboard with sidebar, enrolled courses, progress, and certificates panels |
 | **Member 7** | Contact page with FAQ accordion, contact form, and office info cards |
+| **Member 8** | Ensure responsiveness, cross-browser testing, verification of all bonus featues implementation, and submit QA Report |
 
 > **Integration** — All individual components were unified into a single Vite + React Router SPA with shared routing, layouts, and a consistent design system.
 
